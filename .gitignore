@@ -1,0 +1,16 @@
+# Archivos de dependencias y objetos compilados
+*.o
+*.d
+
+# Ejecutables
+*.exe
+*.out
+*.app
+
+# Carpetas de configuración del editor
+.vscode/
+.idea/
+
+# Carpetas de build
+build/
+bin/
